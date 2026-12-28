@@ -1,0 +1,656 @@
+{
+  "regions": [
+    {
+      "id": "v9_region_1",
+      "name": "中原九州",
+      "recommendedLevel": 1,
+      "locations": [
+        "洛阳城",
+        "青云山",
+        "百草谷",
+        "北境雪原",
+        "赤焰荒漠"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_0_0",
+          "name": "中原九州镇守使",
+          "role": "任务",
+          "location": "洛阳城"
+        },
+        {
+          "id": "v9_npc_0_1",
+          "name": "中原九州药师",
+          "role": "炼丹",
+          "location": "青云山"
+        },
+        {
+          "id": "v9_npc_0_2",
+          "name": "中原九州商会掌柜",
+          "role": "贸易",
+          "location": "百草谷"
+        },
+        {
+          "id": "v9_npc_0_3",
+          "name": "中原九州传功长老",
+          "role": "传功",
+          "location": "北境雪原"
+        },
+        {
+          "id": "v9_npc_0_4",
+          "name": "中原九州秘境引路人",
+          "role": "探索",
+          "location": "赤焰荒漠"
+        }
+      ],
+      "boss": "冰霜巨狼",
+      "chapter": "江湖故梦",
+      "plot": "调查失踪商队，发现封印碎片",
+      "quests": [
+        {
+          "id": "v9_q_0_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 100,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_0_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 200,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_0_0"
+          ]
+        },
+        {
+          "id": "v9_q_0_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 300,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_0_1"
+          ]
+        },
+        {
+          "id": "v9_q_0_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 400,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_0_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v9_region_2",
+      "name": "北境与西域",
+      "recommendedLevel": 100,
+      "locations": [
+        "万兽古林",
+        "天外剑域",
+        "西域商城",
+        "赤砂遗迹",
+        "边境关隘"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_1_0",
+          "name": "北境与西域镇守使",
+          "role": "任务",
+          "location": "万兽古林"
+        },
+        {
+          "id": "v9_npc_1_1",
+          "name": "北境与西域药师",
+          "role": "炼丹",
+          "location": "天外剑域"
+        },
+        {
+          "id": "v9_npc_1_2",
+          "name": "北境与西域商会掌柜",
+          "role": "贸易",
+          "location": "西域商城"
+        },
+        {
+          "id": "v9_npc_1_3",
+          "name": "北境与西域传功长老",
+          "role": "传功",
+          "location": "赤砂遗迹"
+        },
+        {
+          "id": "v9_npc_1_4",
+          "name": "北境与西域秘境引路人",
+          "role": "探索",
+          "location": "边境关隘"
+        }
+      ],
+      "boss": "赤焰魔骏",
+      "chapter": "边关烽烟",
+      "plot": "保护商路并调查灵兽暴走的原因",
+      "quests": [
+        {
+          "id": "v9_q_1_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 3000,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_1_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 6000,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_1_0"
+          ]
+        },
+        {
+          "id": "v9_q_1_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 9000,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_1_1"
+          ]
+        },
+        {
+          "id": "v9_q_1_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 12000,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_1_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v9_region_3",
+      "name": "昆仑仙域",
+      "recommendedLevel": 300,
+      "locations": [
+        "九幽深渊",
+        "昆仑绝巅",
+        "太虚古境",
+        "灵泉仙镇",
+        "剑仙遗府"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_2_0",
+          "name": "昆仑仙域镇守使",
+          "role": "任务",
+          "location": "九幽深渊"
+        },
+        {
+          "id": "v9_npc_2_1",
+          "name": "昆仑仙域药师",
+          "role": "炼丹",
+          "location": "昆仑绝巅"
+        },
+        {
+          "id": "v9_npc_2_2",
+          "name": "昆仑仙域商会掌柜",
+          "role": "贸易",
+          "location": "太虚古境"
+        },
+        {
+          "id": "v9_npc_2_3",
+          "name": "昆仑仙域传功长老",
+          "role": "传功",
+          "location": "灵泉仙镇"
+        },
+        {
+          "id": "v9_npc_2_4",
+          "name": "昆仑仙域秘境引路人",
+          "role": "探索",
+          "location": "剑仙遗府"
+        }
+      ],
+      "boss": "幽冥魔龙",
+      "chapter": "仙门旧约",
+      "plot": "寻回仙门典籍，揭露封印破裂真相",
+      "quests": [
+        {
+          "id": "v9_q_2_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 9000,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_2_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 18000,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_2_0"
+          ]
+        },
+        {
+          "id": "v9_q_2_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 27000,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_2_1"
+          ]
+        },
+        {
+          "id": "v9_q_2_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 36000,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_2_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v9_region_4",
+      "name": "九幽妖魔界",
+      "recommendedLevel": 500,
+      "locations": [
+        "星陨禁地",
+        "妖月城",
+        "魔渊古堡",
+        "狐灵谷",
+        "幽冥渡"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_3_0",
+          "name": "九幽妖魔界镇守使",
+          "role": "任务",
+          "location": "星陨禁地"
+        },
+        {
+          "id": "v9_npc_3_1",
+          "name": "九幽妖魔界药师",
+          "role": "炼丹",
+          "location": "妖月城"
+        },
+        {
+          "id": "v9_npc_3_2",
+          "name": "九幽妖魔界商会掌柜",
+          "role": "贸易",
+          "location": "魔渊古堡"
+        },
+        {
+          "id": "v9_npc_3_3",
+          "name": "九幽妖魔界传功长老",
+          "role": "传功",
+          "location": "狐灵谷"
+        },
+        {
+          "id": "v9_npc_3_4",
+          "name": "九幽妖魔界秘境引路人",
+          "role": "探索",
+          "location": "幽冥渡"
+        }
+      ],
+      "boss": "九尾妖姬",
+      "chapter": "妖魔止战",
+      "plot": "调停妖魔两族争端，阻止战争",
+      "quests": [
+        {
+          "id": "v9_q_3_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 15000,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_3_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 30000,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_3_0"
+          ]
+        },
+        {
+          "id": "v9_q_3_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 45000,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_3_1"
+          ]
+        },
+        {
+          "id": "v9_q_3_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 60000,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_3_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v9_region_5",
+      "name": "太虚神域",
+      "recommendedLevel": 800,
+      "locations": [
+        "混沌边荒",
+        "无极天域",
+        "龙宫",
+        "天宫",
+        "神兽祭坛"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_4_0",
+          "name": "太虚神域镇守使",
+          "role": "任务",
+          "location": "混沌边荒"
+        },
+        {
+          "id": "v9_npc_4_1",
+          "name": "太虚神域药师",
+          "role": "炼丹",
+          "location": "无极天域"
+        },
+        {
+          "id": "v9_npc_4_2",
+          "name": "太虚神域商会掌柜",
+          "role": "贸易",
+          "location": "龙宫"
+        },
+        {
+          "id": "v9_npc_4_3",
+          "name": "太虚神域传功长老",
+          "role": "传功",
+          "location": "天宫"
+        },
+        {
+          "id": "v9_npc_4_4",
+          "name": "太虚神域秘境引路人",
+          "role": "探索",
+          "location": "神兽祭坛"
+        }
+      ],
+      "boss": "雷霆麒麟",
+      "chapter": "神域盟誓",
+      "plot": "联合龙族与仙族修复神印",
+      "quests": [
+        {
+          "id": "v9_q_4_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 24000,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_4_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 48000,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_4_0"
+          ]
+        },
+        {
+          "id": "v9_q_4_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 72000,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_4_1"
+          ]
+        },
+        {
+          "id": "v9_q_4_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 96000,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_4_2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v9_region_6",
+      "name": "天外诸界",
+      "recommendedLevel": 1200,
+      "locations": [
+        "虚空之门",
+        "星河古城",
+        "远古神殿",
+        "归墟",
+        "天外剑庭"
+      ],
+      "npcs": [
+        {
+          "id": "v9_npc_5_0",
+          "name": "天外诸界镇守使",
+          "role": "任务",
+          "location": "虚空之门"
+        },
+        {
+          "id": "v9_npc_5_1",
+          "name": "天外诸界药师",
+          "role": "炼丹",
+          "location": "星河古城"
+        },
+        {
+          "id": "v9_npc_5_2",
+          "name": "天外诸界商会掌柜",
+          "role": "贸易",
+          "location": "远古神殿"
+        },
+        {
+          "id": "v9_npc_5_3",
+          "name": "天外诸界传功长老",
+          "role": "传功",
+          "location": "归墟"
+        },
+        {
+          "id": "v9_npc_5_4",
+          "name": "天外诸界秘境引路人",
+          "role": "探索",
+          "location": "天外剑庭"
+        }
+      ],
+      "boss": "天界神龙",
+      "chapter": "天外归墟",
+      "plot": "进入归墟，选择封印或重建万族盟约",
+      "quests": [
+        {
+          "id": "v9_q_5_0",
+          "objective": "拜访镇守使并调查当地异常",
+          "reward": {
+            "gold": 36000,
+            "fame": 5
+          },
+          "requires": []
+        },
+        {
+          "id": "v9_q_5_1",
+          "objective": "收集当地材料12份",
+          "reward": {
+            "gold": 72000,
+            "fame": 10
+          },
+          "requires": [
+            "v9_q_5_0"
+          ]
+        },
+        {
+          "id": "v9_q_5_2",
+          "objective": "完成当地首领挑战",
+          "reward": {
+            "gold": 108000,
+            "fame": 15
+          },
+          "requires": [
+            "v9_q_5_1"
+          ]
+        },
+        {
+          "id": "v9_q_5_3",
+          "objective": "返回镇守使交付并选择盟约",
+          "reward": {
+            "gold": 144000,
+            "fame": 20
+          },
+          "requires": [
+            "v9_q_5_2"
+          ]
+        }
+      ]
+    }
+  ],
+  "companions": [
+    {
+      "name": "青璃",
+      "race": "灵族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "九尾",
+      "race": "妖族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "紫霜",
+      "race": "仙族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "夜魅",
+      "race": "魔族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "雪姬",
+      "race": "雪灵族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "柔儿",
+      "race": "人族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "月华",
+      "race": "月灵族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    },
+    {
+      "name": "琉璃",
+      "race": "仙族",
+      "adult": true,
+      "stages": [
+        "初遇",
+        "专属委托",
+        "共同历险",
+        "信任盟约",
+        "共同修炼"
+      ],
+      "preserveExisting": true
+    }
+  ]
+}
